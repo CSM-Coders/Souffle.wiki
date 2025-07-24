@@ -1,4 +1,7 @@
 ### Weekly 1: 2025-07-24
+-Camilo: we had difficulties creating the wiki and for this week i am going to talk with our client for obtain more information about the business.
+
+-Samuel: 
 ### Weekly 2: 2025-07-28
 ### Weekly 3: 2025-08-04
 ### Weekly 4: 2025-08-11
