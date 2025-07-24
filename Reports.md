@@ -1,5 +1,5 @@
 ### Weekly 1: 2025-07-24
-*-Camilo:* we had difficulties creating the wiki and for this week i am going to talk with our client for obtain more information about the business.
+**-Camilo:** we had difficulties creating the wiki and for this week i am going to talk with our client for obtain more information about the business.
 
 -Samuel: we had difficulties defining which of the requirements were most, could, should or won't. For this week 
 
