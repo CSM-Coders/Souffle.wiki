@@ -3,7 +3,7 @@
 
 **-Samuel:** we had difficulties defining which of the requirements were most, could, should or won't. For this week I am going to finish the GitHub.
 
-**-Matias:** 
+**-Matias:** we had difficulties creating the parts of the Wiki. For this week I am going to finish organizing the GitHub repository.
 
 ### Weekly 2: 2025-07-28
 ### Weekly 3: 2025-08-04
