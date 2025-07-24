@@ -1,7 +1,9 @@
 ### 1. Team Members
 
 -Camilo Alvarez Villegas
+
 -Samuel Calderon Duque
+
 -Matias Monsalve Ruiz
 
 ### 2. Product Vision Board
