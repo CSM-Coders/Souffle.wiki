@@ -12,6 +12,8 @@
 
 ### 3. Information Gathering
 
+[Vision Board Souflle.pdf](https://github.com/user-attachments/files/21436699/Vision.Board.Souflle.pdf)
+
 ### 4. Project References
 
 ### 5. Functional Requirements
