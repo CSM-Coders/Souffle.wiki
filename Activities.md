@@ -8,6 +8,8 @@
 
 ### 2. Product Vision Board
 
+[Vision Board Souflle.pdf](https://github.com/user-attachments/files/21433017/Vision.Board.Souflle.pdf)
+
 ### 3. Information Gathering
 
 ### 4. Project References
