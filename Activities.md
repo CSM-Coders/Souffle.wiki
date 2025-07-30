@@ -6,16 +6,11 @@
 
 -Matias Monsalve Ruiz
 
-### 2. Product Vision Board
+### 2. Product Vision Board and information Gathering
 
 <img width="1291" height="798" alt="image" src="https://github.com/user-attachments/assets/3a31bfa9-e8d5-4d6e-abaf-ddf1111d525c" />
 
 [Vision Board Souflle.pdf](https://github.com/user-attachments/files/21433017/Vision.Board.Souflle.pdf)
-
-
-### 3. Information Gathering
-
-[Vision Board Souflle.pdf](https://github.com/user-attachments/files/21436699/Vision.Board.Souflle.pdf)
 
 ### 4. Project References
 
