@@ -6,7 +6,9 @@
 **-Matias:** we had difficulties creating the parts of the Wiki. For this week I am going to finish organizing the GitHub repository.
 
 ### Weekly 2: 2025-07-28
-**-Camilo:**
+**-Camilo:** Last week, I organized everything related to the repository, the project, and the GitHub wiki. I also created the requirements with the requested structure, but I had difficulty identifying each requirement.
+
+This week, we organized the requirements that we were going to start implementing in sprint 1 and assigned them to each person to begin developing the web application.
 
 **-Samuel:**
 
