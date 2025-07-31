@@ -10,7 +10,7 @@
 
 **-Samuel:**
 
-**-Matias:**
+**-Matias:** I finished organizing the Wiki. We had problems with the instructions from the first week of the Sprint. For this week I am going to correct and improve the mistakes from the first week and continue with code development.
 
 
 ### Weekly 3: 2025-08-04
