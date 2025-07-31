@@ -10,7 +10,7 @@
 
 This week, we organized the requirements that we were going to start implementing in sprint 1 and assigned them to each person to begin developing the web application.
 
-**-Samuel:**
+**-Samuel:** Last week, I helped with the organization of the GitHub the Wiki and  then modify some requirements. This week im going to be registering the requirements in the Backlog with the description of each activity.
 
 **-Matias:** I finished organizing the Wiki. We had problems with the instructions from the first week of the Sprint. For this week I am going to correct and improve the mistakes from the first week and continue with code development.
 
