@@ -9,6 +9,9 @@
 ### 2. Product Vision Board
 
 <img width="1291" height="798" alt="image" src="https://github.com/user-attachments/assets/3a31bfa9-e8d5-4d6e-abaf-ddf1111d525c" />
+<img width="1291" height="798" alt="image" src="
+<img width="446" height="865" alt="Captura de pantalla 2025-07-31 141336" src="https://github.com/user-attachments/assets/d18e169a-5c1c-4fdc-aab6-c08b6cd3d58a" />" />
+
 
 [Vision Board Souflle.pdf](https://github.com/user-attachments/files/21433017/Vision.Board.Souflle.pdf)
 
