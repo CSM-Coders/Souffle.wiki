@@ -8,7 +8,7 @@
 
 ### 2. Product Vision Board
 
-<img width="1300" height="800" alt="Souffle Vision Board" src="https://github.com/user-attachments/assets/ea6fb0c3-ade0-4ec2-a20d-14a0191e20fe" />
+<img width="1100" height="800" alt="Souffle Vision Board" src="https://github.com/user-attachments/assets/ea6fb0c3-ade0-4ec2-a20d-14a0191e20fe" />
 <img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/fc360021-b334-48a8-a332-4efb8d63a1dc" />
 
 
