@@ -1,7 +1,7 @@
 ### Weekly 1: 2025-07-24
 **-Camilo:** we had difficulties creating the Wiki and for this week I am going to talk with our client to obtain more information about the business.
 
-**-Samuel:** we had difficulties defining which of the requirements were most, could, should or won't. For this week I am going to finish the GitHub.
+**-Samuel:** we had difficulties defining which of the requirements were must, could, should or won't. For this week I am going to finish organizing the GitHub Wiki.
 
 **-Matias:** we had difficulties creating the parts of the Wiki. For this week I am going to finish organizing the GitHub repository.
 
