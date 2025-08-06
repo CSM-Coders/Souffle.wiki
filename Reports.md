@@ -16,6 +16,12 @@ This week, we organized the requirements that we were going to start implementin
 
 
 ### Weekly 3: 2025-08-04
+**-Camilo:** 
+
+**-Samuel:** 
+
+**-Matias:** 
+
 ### Weekly 4: 2025-08-11
 ### Weekly 5: 2025-08-18
 ### Weekly 6: 2025-08-25
