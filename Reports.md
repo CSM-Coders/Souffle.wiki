@@ -20,7 +20,7 @@ This week, we organized the requirements that we were going to start implementin
 
 **-Samuel:** 
 
-**-Matias:** 
+**-Matias:** I started developing the web application. We had problems accessing the localhost server. For this week I am going to continue with the web application and have the MVP ready.
 
 ### Weekly 4: 2025-08-11
 ### Weekly 5: 2025-08-18
