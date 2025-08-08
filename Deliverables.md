@@ -64,6 +64,21 @@ The target users are pastry enthusiasts of all ages. They are expected to have b
 ## 2. References
 The information was mainly obtained through meetings with the owner of Soufflé. During these conversations, she explained that the current WhatsApp-based system causes constant delays in responses, making some customers lose interest before completing a purchase. She also mentioned that many inquiries are repetitive, requiring time and money for a process that could be automated. In her experience, having a website that clearly displays courses, dates, and prices, and allows online payments, would reduce costs and improve the customer experience.
 
+1.Instagram of Souffle
+
+-https://www.instagram.com/souffle.co/
+
+-https://www.instagram.com/susisouffle/
+
+2.WhatsApp where people buy and request information about courses
+
+-https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado%20en%20un%20producto%20%F0%9F%98%81
+
+3.number of the Souffle owner(Susana Gómez)
+
+-+57 314 7607756
+
+4.Documentation 
 - ISO/IEC/IEEE 29148:2011 Standard  
 - Example projects: NAX, TalentSwap, FridgeToFeast  
 - [Django Documentation](https://docs.djangoproject.com/)  
