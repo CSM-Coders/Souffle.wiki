@@ -16,7 +16,7 @@ This week, we organized the requirements that we were going to start implementin
 
 
 ### Weekly 3: 2025-08-04
-**-Camilo:** 
+**-Camilo:** Last week, I moved forward with part of the web application development and had some issues with using Git, but I was able to resolve them easily. This week, we are organizing and finishing delivery 1 of the project, and next week we will continue with the development so that we can show a visible functional preview in Thursday's class.
 
 **-Samuel:** This week I worked in the information about the courses that are available and implemented in the web application. Last week the requirements were assign and started working in them.
 
