@@ -19,7 +19,7 @@ The platform must operate on common web browsers and mobile devices. It is subje
 ## 2. References
 
 - Towards a New Template for the Specification of Requirements in Semi-Structured Natural Language  
-- Vision Board: Soufflé (see attached image)  
+- Vision Board: Soufflé 
 - Course material and professor guidelines from Universidad EAFIT  
 
 ## 3. Specific Requirements
