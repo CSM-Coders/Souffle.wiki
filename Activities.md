@@ -20,14 +20,17 @@ La información se obtuvo principalmente a través de reuniones con la dueña de
 ### 4. Project References
 
 1.Instagram de la empresa
+
 https://www.instagram.com/souffle.co/
 
 https://www.instagram.com/susisouffle/
 
 2. WhatsApp donde la gente compra y pide información de los cursos
+
 https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado%20en%20un%20producto%20%F0%9F%98%81
 
 3. Numero de la dueña de Soufflé(Susana Gómez)
+
 +57 314 7607756
 
 
