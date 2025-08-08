@@ -1,4 +1,4 @@
-### Deliverable 1: Project definition and Software Requirements Specification
+# Deliverable 1: Project definition and Software Requirements Specification
 
 ## 1. Introduction
 
@@ -84,6 +84,6 @@ Each requirement is identified by a unique code and defined clearly following th
 ## 4. Video
 
 
-### Deliverable 2: Solution design and Functionality preview
-### Deliverable 3: MVP
-### Deliverable 4: MVP + Documentation
+# Deliverable 2: Solution design and Functionality preview
+# Deliverable 3: MVP
+# Deliverable 4: MVP + Documentation
