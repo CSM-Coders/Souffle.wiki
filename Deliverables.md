@@ -89,7 +89,6 @@ The information was mainly obtained through meetings with the owner of Soufflé.
 ## 3. Specific Requirements
 
 ### 3.1 Functional Requirements (FR)
-## Functional Requirements (FR)
 
 - **FR01**: If the user opens the Souffle web application, the system should display a welcome message within 3 seconds. (S)  
 - **FR02**: If the user opens the Souffle web application, the system shall display the catalog with all the courses with names and categories within 3 seconds. (M)  
