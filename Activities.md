@@ -15,24 +15,23 @@
 
 ### 3. Information Gathering
 
-La información se obtuvo principalmente a través de reuniones con la dueña de Soufflé. En estas conversaciones, ella explicó que el sistema actual basado en WhatsApp genera constantes demoras en las respuestas, lo que hace que algunos clientes pierdan interés antes de concretar la compra. También comentó que muchas de las consultas son repetitivas, lo que implica invertir tiempo y dinero en un proceso que podría automatizarse. Según su experiencia, contar con una página web que muestre de forma clara los cursos, fechas y precios, y que permita pagar en línea, reduciría costos y mejoraría la experiencia del cliente.
+The information was obtained mainly through meetings with the owner of Soufflé. In these conversations, she explained that the current WhatsApp-based system causes constant delays in responses, which causes some customers to lose interest before completing their purchase. She also commented that many of the inquiries are repetitive, which means investing time and money in a process that could be automated. Based on her experience, having a website that clearly displays courses, dates, and prices, and allows for online payment, would reduce costs and improve the customer experience.
 
 ### 4. Project References
 
-1.Instagram de la empresa
+1.Instagram de of Souffle
 
 https://www.instagram.com/souffle.co/
 
 https://www.instagram.com/susisouffle/
 
-2. WhatsApp donde la gente compra y pide información de los cursos
+2. WhatsApp where people buy and request information about courses
 
 https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado%20en%20un%20producto%20%F0%9F%98%81
 
-3. Numero de la dueña de Soufflé(Susana Gómez)
+3. Soufflé owner's number (Susana Gómez)
 
 +57 314 7607756
-
 
 ### 5. Functional Requirements
 
