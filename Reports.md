@@ -18,7 +18,7 @@ This week, we organized the requirements that we were going to start implementin
 ### Weekly 3: 2025-08-04
 **-Camilo:** 
 
-**-Samuel:** 
+**-Samuel:** This week I worked in the information about the courses that are available and implemented in the web application. Last week the requirements were assign and started working in them.
 
 **-Matias:** I started developing the web application. We had problems accessing the localhost server. For this week I am going to continue with the web application and have the MVP ready.
 
