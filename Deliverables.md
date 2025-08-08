@@ -81,6 +81,8 @@ Each requirement is identified by a unique code and defined clearly following th
 - **CR04:** The system shall integrate with WhatsApp for redirection to a predefined contact.  
 - **CR05:** The system shall operate reliably with a maximum downtime of 1% monthly.  
 
+## 4. Video
+
 
 ### Deliverable 2: Solution design and Functionality preview
 ### Deliverable 3: MVP
