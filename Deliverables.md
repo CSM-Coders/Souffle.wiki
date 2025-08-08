@@ -66,17 +66,17 @@ The information was mainly obtained through meetings with the owner of Soufflé.
 
 1.Instagram of Souffle
 
--https://www.instagram.com/souffle.co/
+- https://www.instagram.com/souffle.co/
 
--https://www.instagram.com/susisouffle/
+- https://www.instagram.com/susisouffle/
 
 2.WhatsApp where people buy and request information about courses
 
--https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado%20en%20un%20producto%20%F0%9F%98%81
+- https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado%20en%20un%20producto%20%F0%9F%98%81
 
 3.number of the Souffle owner(Susana Gómez)
 
--+57 314 7607756
+- +57 314 7607756
 
 4.Documentation 
 - ISO/IEC/IEEE 29148:2011 Standard  
