@@ -138,11 +138,13 @@ The information was mainly obtained through meetings with Soufflé's owner. Duri
 - **LDR02:** The system shall store course data (name, category, price, description, images).  
 - **LDR03:** The system shall store available schedules and quotas per course.  
 - **LDR04:** The system shall record purchases linked to the email and selected schedule.  
+- **LDR05**: The system shall prevent overselling by rejecting purchases when quota = 0.
 
 ---
 
 ### 3.4 Constraints (C)
 - **C01:** The application shall be built with Python and Django.  
 - **C02:** MongoDB may be used for user and purchase data.  
-- **C03:** Responsive design shall be implemented.  
-- **C04:** If no login is implemented, the user’s email shall still be captured.  
+- **C03:** The user interface shall implement responsive web design.
+- **C04:** The system shall integrate with an SMTP/email provider to send purchase confirmations.
+- **C05**: The system shall support WhatsApp deep links for optional direct contact from course detail.
