@@ -19,13 +19,13 @@ The information was obtained mainly through meetings with the owner of Soufflé.
 
 ### 4. Project References
 
-1.Instagram de of Souffle
+1.Souffle's Instagram 
 
 https://www.instagram.com/souffle.co/
 
 https://www.instagram.com/susisouffle/
 
-2. WhatsApp where people buy and request information about courses
+2.WhatsApp where people buy and request information about courses
 
 https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado%20en%20un%20producto%20%F0%9F%98%81
 
