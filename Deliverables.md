@@ -62,23 +62,23 @@ The target users are pastry enthusiasts of all ages. They are expected to have b
 ---
 
 ## 2. References
-The information was mainly obtained through meetings with the owner of Soufflé. During these conversations, she explained that the current WhatsApp-based system causes constant delays in responses, making some customers lose interest before completing a purchase. She also mentioned that many inquiries are repetitive, requiring time and money for a process that could be automated. In her experience, having a website that clearly displays courses, dates, and prices, and allows online payments, would reduce costs and improve the customer experience.
+The information was mainly obtained through meetings with Soufflé's owner. During these conversations, she explained that the current WhatsApp-based system causes constant delays in responses, making some customers lose interest before completing a purchase. She also mentioned that many inquiries are repetitive, requiring time and money for a process that could be automated. In her experience, having a website that clearly displays courses, dates, and prices, and allows online payments, would reduce costs and improve the customer experience.
 
-1.Instagram of Souffle
+1. Souffle's Instagram
 
 - https://www.instagram.com/souffle.co/
 
 - https://www.instagram.com/susisouffle/
 
-2.WhatsApp where people buy and request information about courses
+2. WhatsApp where people buy and request information about courses
 
 - https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado%20en%20un%20producto%20%F0%9F%98%81
 
-3.number of the Souffle owner(Susana Gómez)
+3. Souffle's owner (Susana Gómez) phone number
 
 - +57 314 7607756
 
-4.Documentation 
+4. Documentation 
 - ISO/IEC/IEEE 29148:2011 Standard  
 - Example projects: NAX, TalentSwap, FridgeToFeast  
 - [Django Documentation](https://docs.djangoproject.com/)  
@@ -90,37 +90,37 @@ The information was mainly obtained through meetings with the owner of Soufflé.
 
 ### 3.1 Functional Requirements (FR)
 
-- **FR01**: If the user opens the Souffle web application, the system should display a welcome message within 3 seconds. (S)  
-- **FR02**: If the user opens the Souffle web application, the system shall display the catalog with all the courses with names and categories within 3 seconds. (M)  
-- **FR03**: If the user opens the Souffle web application, the system should have at the bottom a section “About us” with the information of the owner and other ways to contact her within 3 seconds. (S)  
-- **FR04**: If the user opens the Souffle web application, the system could display at the top a registration button within 3 seconds. (C)  
-- **FR05**: If the user opens the Souffle web application, the system could display a login button at the top within 3 seconds. (C)  
-- **FR06**: If the user clicks the registration button, the system could provide the user with the possibility to go to another window to complete the creation of the account within 3 seconds. (C)  
-- **FR07**: While the user is in the registration window, the system could display one field for the email address within 3 seconds. (C)  
-- **FR08**: While the user is in the registration window, the system could display one field for the password within 3 seconds. (C)  
-- **FR09**: While the user is in the registration window, the system could display one confirmation button within 3 seconds. (C)  
-- **FR10**: After the user clicks on the registration confirmation button, the system could store the user's account data for future access within 3 seconds. (C)  
-- **FR11**: If the user clicks the login button, the system could provide the user with the possibility to go to another window to complete the login of the account within 3 seconds. (C)  
-- **FR12**: While the user is in the login window, the system could display one field for the email within 3 seconds. (C)  
-- **FR13**: While the user is in the login window, the system could display one field for the password within 3 seconds. (C)  
-- **FR14**: While the user is in the login window, the system could display one continue button for the access within 3 seconds. (C)  
-- **FR15**: After the user clicks the continuation button, the system could confirm if that account exists within 3 seconds. (C)  
-- **FR16**: After the system confirms the account, the system could redirect the user to the home page within 4 seconds. (C)  
-- **FR17**: If the user clicks on the button of any course, the system shall provide the user with the possibility to go to another window about that course within 4 seconds. (M)  
-- **FR18**: While the user is on the selected course window, the Souffle web application should display images about the course and the products within 3 seconds. (S)  
-- **FR19**: While the user is on the selected course window, the Souffle web application should display a WhatsApp icon within 3 seconds. (S)  
-- **FR20**: If the user clicks on the WhatsApp icon, the system should redirect the user to the owner's WhatsApp within 5 seconds. (S)  
-- **FR21**: While the user is on the selected course window, the Souffle web application shall display detailed information about the course within 3 seconds. (M)  
-- **FR22**: While the user is on the selected course window, the Souffle web application shall display detailed information about the price of the course within 3 seconds. (M)  
-- **FR23**: While the user is on the selected course window, the Souffle web application shall display detailed information about the duration of the course within 3 seconds. (M)  
-- **FR24**: While the user is on the selected course window, the Souffle web application shall display detailed information about what the user will learn in the course within 3 seconds. (M)  
-- **FR25**: While the user is on the selected course window, the Souffle web application shall display the buttons of schedule and purchase within 3 seconds. (M)  
-- **FR26**: If the user clicks on the schedules button, the system shall display the available schedules with their quotas within 2 seconds. (M)  
-- **FR27**: After the user clicks the button of schedules, the system shall provide the user with the possibility to select the dates and the hours available for the course. (M)  
-- **FR28**: After the user selects the schedule, the system shall save the option within 2 seconds. (M)  
-- **FR29**: If the user selected a schedule and the user entered his/her email address, the system should allow the user to purchase the course within 2 seconds. (M)  
-- **FR30**: If the user selects the purchase button, the system should remove a quota for that course from the system. (M)  
-- **FR31**: After the user purchases the course, the system should send an email with confirmation and all information about the course within 30 seconds. (S)  
+- **FR01**: The system should display a welcome message on the home page. (S)  
+- **FR02**: The system shall display the catalog with all courses, including names and categories. (M)  
+- **FR03**: The system should display an “about us” section with owner information and contact options. (S)  
+- **FR04**: The system could display a registration button at the top of the page. (C)  
+- **FR05**: The system could display a login button at the top of the page. (C)  
+- **FR06**: The system could navigate to the registration page when the user clicks the registration button. (C)  
+- **FR07**: The system could display an email address input field on the registration page. (C)  
+- **FR08**: The system could display a password input field on the registration page. (C)  
+- **FR09**: The system could display a confirmation or submit button on the registration page. (C)  
+- **FR10**: The system could store the user’s account data after the registration form is submitted. (C)  
+- **FR11**: The system could navigate to the login page when the user clicks the login button. (C)  
+- **FR12**: The system could display an email input field on the login page. (C)  
+- **FR13**: The system could display a password input field on the login page. (C)  
+- **FR14**: The system could display a continue or sign-in button on the login page. (C)  
+- **FR15**: The system could verify whether the account exists and the credentials are valid after the user submits the login form. (C)  
+- **FR16**: The system could redirect the user to the home page after successful authentication. (C)  
+- **FR17**: The system shall open the course details page when the user selects a course in the catalog. (M)  
+- **FR18**: The system should display images related to the course and its products on the course details page. (S)  
+- **FR19**: The system should display a WhatsApp contact icon on the course details page. (S)  
+- **FR20**: The system should redirect the user to the owner’s WhatsApp contact when the WhatsApp icon is clicked. (S)  
+- **FR21**: The system shall display detailed information about the course on the course details page. (M)  
+- **FR22**: The system shall display the course price on the course details page. (M)  
+- **FR23**: The system shall display the course duration on the course details page. (M)  
+- **FR24**: The system shall display what the user will learn in the course on the course details page. (M)  
+- **FR25**: The system shall display the schedule and purchase buttons on the course details page. (M)  
+- **FR26**: The system shall display the available schedules and their quotas when the user clicks the schedule button. (M)  
+- **FR27**: The system shall provide the user with the ability to select available dates and hours for the course. (M)  
+- **FR28**: The system shall save the selected schedule after the user makes a selection. (M)  
+- **FR29**: The system shall provide the user with the ability to proceed with the course purchase if and only if a schedule is selected and an email address is provided. (M)  
+- **FR30**: The system shall decrease the available quota for the course after the user confirms the purchase. (M)  
+- **FR31**: The system should send a confirmation email with the course details after a successful purchase. (S)
 
 ---
 
