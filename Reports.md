@@ -23,6 +23,12 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** I started developing the web application. We had problems accessing the localhost server. For this week I am going to continue with the web application and have the MVP ready.
 
 ### Weekly 4: 2025-08-11
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:** I continued developing the web application as well as filling the information needed for the deliverable. We had problems with the creation of buttons that redirect the user to another page. For this week I am going to continue developing the web application and preparing for the review #1.
+
 ### Weekly 5: 2025-08-18
 ### Weekly 6: 2025-08-25
 ### Weekly 7: 2025-09-01
