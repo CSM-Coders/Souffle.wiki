@@ -142,3 +142,9 @@ The information was mainly obtained through meetings with Soufflé's owner. Duri
 - **C03:** The user interface shall implement responsive web design.
 - **C04:** The system shall integrate with an SMTP/email provider to send purchase confirmations.
 - **C05**: The system shall support WhatsApp deep links for optional direct contact from course detail.
+
+---
+
+## 4. Video
+
+Link: https://youtu.be/gb658mkOZIc
