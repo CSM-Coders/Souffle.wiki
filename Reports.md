@@ -23,7 +23,7 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** I started developing the web application. We had problems accessing the localhost server. For this week I am going to continue with the web application and have the MVP ready.
 
 ### Weekly 4: 2025-08-11
-**-Camilo:**
+**-Camilo:** Last week I worked on creating and detailing the descriptions for each course, including duration, learning outcomes, materials, and prices. I had some problems making the course buttons redirect to another window when clicked. This week I will focus on uploading this content to the web application and reviewing that each course page is correctly displayed with all its information.
 
 **-Samuel:** Last week I helped finishing the courses that are available, with the names and description. This week we are implementing the WhatsApp button and each curse individual information.
 
