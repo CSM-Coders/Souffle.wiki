@@ -25,7 +25,7 @@ This week, we organized the requirements that we were going to start implementin
 ### Weekly 4: 2025-08-11
 **-Camilo:**
 
-**-Samuel:**
+**-Samuel:** Last week I helped finishing the courses that are available, with the names and description. This week we are implementing the WhatsApp button and each curse individual information.
 
 **-Matias:** I continued developing the web application as well as filling the information needed for the deliverable. We had problems with the creation of buttons that redirect the user to another page. For this week I am going to continue developing the web application and preparing for the review #1.
 
