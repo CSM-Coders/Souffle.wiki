@@ -1,3 +1,5 @@
+## 1. Weekly Meetings
+
 ### Weekly 1: 2025-07-24
 **-Camilo:** we had difficulties creating the Wiki and for this week I am going to talk with our client to obtain more information about the business.
 
@@ -30,13 +32,109 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** I continued developing the web application as well as filling the information needed for the deliverable. We had problems with the creation of buttons that redirect the user to another page. For this week I am going to continue developing the web application and preparing for the review #1.
 
 ### Weekly 5: 2025-08-18
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 6: 2025-08-25
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 7: 2025-09-01
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 8: 2025-09-08
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 9: 2025-09-15
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 10: 2025-09-22
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 11: 2025-09-29
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 12: 2025-10-06
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 13: 2025-10-13
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 14: 2025-10-20
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
 ### Weekly 15: 2025-10-27
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
+
+## 2. Retrospective
+
+### Retrospective 1
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:** We should continue meeting each week as we discuss what are we going to do as well as start developing the planned work. We should start reading in advance the topics for the class and asking what is the correct format for each topic (e.g. the requirements). We should stop editing the code all at the same time and let the others know when we are editing.
+
+### Retrospective 2
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
+### Retrospective 3
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
+
+### Retrospective 4
+**-Camilo:**
+
+**-Samuel:**
+
+**-Matias:**
