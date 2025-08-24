@@ -34,7 +34,7 @@ This week, we organized the requirements that we were going to start implementin
 ### Weekly 5: 2025-08-18
 **-Camilo:**
 
-**-Samuel:**
+**-Samuel:** Last week I finished working on the first sprint. For this we are going to work on our requirements and check the deliverable 2.
 
 **-Matias:** Last week I delivered the first sprint. We are not facing any problems. For this week I am going to check the deliverable 2 template to make sure we plan everything so it is easier for us. 
 
