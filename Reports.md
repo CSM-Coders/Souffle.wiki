@@ -32,14 +32,14 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** I continued developing the web application as well as filling the information needed for the deliverable. We had problems with the creation of buttons that redirect the user to another page. For this week I am going to continue developing the web application and preparing for the review #1.
 
 ### Weekly 5: 2025-08-18
-**-Camilo:**
+**-Camilo:** Last week I helped review sprint 1 and organized initial requirements. This week I am checking the deliverable 2 and defining my part. Next week I will work on writing my section and align with the team. The main difficulty was clarifying the scope of the requirements.
 
 **-Samuel:** Last week I finished working on the first sprint. For this we are going to work on our requirements and check the deliverable 2.
 
 **-Matias:** Last week I delivered the first sprint. We are not facing any problems. For this week I am going to check the deliverable 2 template to make sure we plan everything so it is easier for us. 
 
 ### Weekly 6: 2025-08-25
-**-Camilo:**
+**-Camilo:** Last week I reviewed deliverable 2 and defined my section. This week I am focused on meetings with the client and aligning feedback with the team. Next week I will start working on the code. The main difficulty was coordinating the meeting times.
 
 **-Samuel:**
 
