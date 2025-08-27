@@ -43,7 +43,7 @@ This week, we organized the requirements that we were going to start implementin
 
 **-Samuel:**
 
-**-Matias:**
+**-Matias:** Last week I checked the deliverable 2 template. We are facing some problems related to availability, as we all have a lot of things to do. For this week, I am going to modify and correct the requirements and backlog from deliverable 1.
 
 ### Weekly 7: 2025-09-01
 **-Camilo:**
@@ -112,29 +112,10 @@ This week, we organized the requirements that we were going to start implementin
 ## 2. Retrospective
 
 ### Retrospective 1
-**-Camilo:**
-
-**-Samuel:** We should continue working as a team doing de weeklies and completing the requirements. We should start managing better the time and have better communication  with the team.  We should stop thinking that everyone understands what we are saying.
-
-**-Matias:** We should continue meeting each week as we discuss what are we going to do as well as start developing the planned work. We should start reading in advance the topics for the class and asking what is the correct format for each topic (e.g. the requirements). We should stop editing the code all at the same time and let the others know when we are editing.
+ We should continue meeting each week as we discuss what are we going to do as well as start developing the planned work. We should start reading in advance the topics for the class and asking what is the correct format for each topic (e.g. the requirements). We should stop editing the code all at the same time and let the others know when we are editing.
 
 ### Retrospective 2
-**-Camilo:**
-
-**-Samuel:**
-
-**-Matias:**
 
 ### Retrospective 3
-**-Camilo:**
-
-**-Samuel:**
-
-**-Matias:**
 
 ### Retrospective 4
-**-Camilo:**
-
-**-Samuel:**
-
-**-Matias:**
