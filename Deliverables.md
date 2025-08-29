@@ -125,15 +125,15 @@ The information was mainly obtained through meetings with Soufflé's owner. Duri
 
 - **FR18**: The system should provide the user with the ability to contact the owner via WhatsApp. (S)
 
-
 ---
 
 ### 3.2 Usability Requirements (UR)
-- **UR01:** The website shall be responsive and intuitive.  
-- **UR02:** All main actions (registration, login, purchase) shall require no more than 3 clicks.  
-- **UR03:** The interface shall load in less than 3 seconds with an average internet connection.  
-- **UR04:** A message shall be displayed upon success or error in registration or purchase.  
-- **UR05:** The system shall use contrasting colors and readable fonts.  
+- **UR01:** The system shall fit the Catalog and Course Detail pages on 360–414 px-wide screens without horizontal scrolling, and all tappable controls shall be ≥ 44×44 px.
+- **UR02:** Users shall complete registration, login, and purchase in ≤ 3 clicks/taps after entering each flow (excluding typing) for ≥ 90% of tested paths.
+- **UR03:** On a 10 Mbps connection, Catalog, and Course Detail shall load in ≤ 3.0 s at the 80th percentile.  
+- **UR04:** After submitting registration, login, or purchase, the system shall show a success or error message within 1 s of the server response and move keyboard focus to it.
+- **UR05:** Text and UI shall have contrasting colors (different font and background color) base font size ≥ 16 px, and a visible focus indicator on all interactive elements.
+
 
 ---
 
