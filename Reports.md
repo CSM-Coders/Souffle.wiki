@@ -39,9 +39,9 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** Last week I delivered the first sprint. We are not facing any problems. For this week I am going to check the deliverable 2 template to make sure we plan everything so it is easier for us. 
 
 ### Weekly 6: 2025-08-25
-**-Camilo:** Last week I reviewed deliverable 2 and defined my section. This week I am focused on meetings with the client and aligning feedback with the team. Next week I will start working on the code. The main difficulty was coordinating the meeting times.
+**-Camilo:** Last week I reviewed deliverable 2 and defined my section. We are facing some issues with the meetings. This week I am focused on meetings with the client and aligning feedback with the team. Next week I will start working on the code. The main difficulty was coordinating the meeting times.
 
-**-Samuel:**
+**-Samuel:** Last week I reviewed the deliverable 2 template. We have some problems arranging our meetings. This week I am going to change the requirements and backlog from deliverable 1.
 
 **-Matias:** Last week I checked the deliverable 2 template. We are facing some problems related to availability, as we all have a lot of things to do. For this week, I am going to modify and correct the requirements and backlog from deliverable 1.
 
