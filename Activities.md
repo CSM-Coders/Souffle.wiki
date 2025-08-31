@@ -72,7 +72,7 @@ https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado
 - **FR18**: The system should provide the user with the ability to contact the owner via WhatsApp. (S)
 
 ### 6. Domain Model 
-![Imagen de WhatsApp 2025-08-28 a las 12 38 02_6447ae34](https://github.com/user-attachments/assets/71e3a37e-25d8-40fa-8176-e64c139971e1)
+![Imagen de WhatsApp 2025-08-31 a las 14 15 48_5882055a](https://github.com/user-attachments/assets/c0c2e084-443a-4bfd-b909-5cae31fb19e5)
 
 
 ### 7. Elevator Pitch
