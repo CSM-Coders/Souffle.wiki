@@ -48,9 +48,9 @@ This week, we organized the requirements that we were going to start implementin
 ### Weekly 7: 2025-09-01
 **-Camilo:**
 
-**-Samuel:**
+**-Samuel:** Last week I changed the requirements and backlog from deliverable 1. I am facing problems regarding the implementation of my requirement. For this week, I am going to correct and test the assigned requirement and finish the deliverable. 
 
-**-Matias:**
+**-Matias:** Last week I modified the requirements and backlog from deliverable 1. We are having some problems related to the correct way to make the diagrams. For this week, I am going to implement and test the assigned requirement as well as finish deliverable 2. 
 
 ### Weekly 8: 2025-09-08
 **-Camilo:**
