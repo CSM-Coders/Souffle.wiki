@@ -158,3 +158,5 @@ The information was mainly obtained through meetings with Soufflé's owner. Duri
 ## 4. Video
 
 Link: https://youtu.be/gb658mkOZIc
+
+Deliverable 2: Solution design + Functionality preview
