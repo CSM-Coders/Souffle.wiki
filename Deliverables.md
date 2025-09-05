@@ -159,6 +159,8 @@ The information was mainly obtained through meetings with Soufflé's owner. Duri
 
 Link: https://youtu.be/gb658mkOZIc
 
+---
+
 # Deliverable 2: Solution design + Functionality preview
 
 ## 1. Architecture & Data
@@ -167,17 +169,22 @@ Link: https://youtu.be/gb658mkOZIc
 
 <img width="1838" height="400" alt="image" src="https://github.com/user-attachments/assets/1ba7b910-72f9-4478-af6e-298bc60ebfde" />
 
+---
 
 ### 1.2 Component Diagram
 
 <img width="808" height="413" alt="image" src="https://github.com/user-attachments/assets/2f7c54b0-5741-450c-b327-90e3252cda58" />
 
+---
 
 ### 1.3 Data Model
 
 <img width="448" height="552" alt="image" src="https://github.com/user-attachments/assets/815d9a25-dfe8-4968-8368-1ebe65b77ea5" />
 
+---
 
 ## 2. Mockups
+
+---
 
 ## 4. Video
