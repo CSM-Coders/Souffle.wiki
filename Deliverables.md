@@ -165,9 +165,18 @@ Link: https://youtu.be/gb658mkOZIc
 
 ### 1.1 Deployment Diagram
 
+<img width="1226" height="498" alt="image" src="https://github.com/user-attachments/assets/35f4b01e-81bc-46ed-b17d-8c57e87b686e" />
+
+
 ### 1.2 Component Diagram
 
+<img width="808" height="413" alt="image" src="https://github.com/user-attachments/assets/2f7c54b0-5741-450c-b327-90e3252cda58" />
+
+
 ### 1.3 Data Model
+
+<img width="448" height="552" alt="image" src="https://github.com/user-attachments/assets/815d9a25-dfe8-4968-8368-1ebe65b77ea5" />
+
 
 ## 2. Mockups
 
