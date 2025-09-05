@@ -165,7 +165,7 @@ Link: https://youtu.be/gb658mkOZIc
 
 ### 1.1 Deployment Diagram
 
-<img width="1226" height="498" alt="image" src="https://github.com/user-attachments/assets/35f4b01e-81bc-46ed-b17d-8c57e87b686e" />
+<img width="1838" height="739" alt="image" src="https://github.com/user-attachments/assets/1ba7b910-72f9-4478-af6e-298bc60ebfde" />
 
 
 ### 1.2 Component Diagram
