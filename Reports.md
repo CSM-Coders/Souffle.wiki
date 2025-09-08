@@ -46,7 +46,7 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** Last week I checked the deliverable 2 template. We are facing some problems related to availability, as we all have a lot of things to do. For this week, I am going to modify and correct the requirements and backlog from deliverable 1.
 
 ### Weekly 7: 2025-09-01
-**-Camilo:**
+**-Camilo:** Last week I worked on some requirements from sprint 2. I had some difficulties with migrations and database. For this week, I will finish the implementing the requirements and do some tests.
 
 **-Samuel:** Last week I changed the requirements and backlog from deliverable 1. I am facing problems regarding the implementation of my requirement. For this week, I am going to correct and test the assigned requirement and finish the deliverable. 
 
