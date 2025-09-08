@@ -185,8 +185,12 @@ Link: https://youtu.be/gb658mkOZIc
 
 ## 2. Mockups
 <img width="1898" height="906" alt="image" src="https://github.com/user-attachments/assets/0d556f1f-9347-4a65-99f1-b15c02ddee0e" />
-<img width="1891" height="901" alt="image" src="https://github.com/user-attachments/assets/4dfa6054-d87c-4c55-ac92-3c9f0de5000c" />
-
+<img width="1897" height="907" alt="image" src="https://github.com/user-attachments/assets/13696931-2c2b-4d37-8ba5-6c0e1b2dd8ff" />
+<img width="1887" height="896" alt="image" src="https://github.com/user-attachments/assets/daadc03c-9594-4065-8ea6-9a289ab440c9" />
+<img width="1891" height="897" alt="image" src="https://github.com/user-attachments/assets/8864a5e3-b41d-48f3-9c76-9c0241639b8f" />
+<img width="1895" height="902" alt="image" src="https://github.com/user-attachments/assets/9ee12505-fa53-4b40-b250-9f3e8d361c54" />
+<img width="1891" height="897" alt="image" src="https://github.com/user-attachments/assets/030f1ce5-7b2d-4c4c-abc6-a4b0469551bf" />
+<img width="1885" height="895" alt="image" src="https://github.com/user-attachments/assets/d39ab7b7-7a9a-49ae-abc7-776178db5d32" />
 
 ---
 
