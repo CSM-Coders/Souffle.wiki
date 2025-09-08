@@ -184,6 +184,9 @@ Link: https://youtu.be/gb658mkOZIc
 ---
 
 ## 2. Mockups
+<img width="1898" height="906" alt="image" src="https://github.com/user-attachments/assets/0d556f1f-9347-4a65-99f1-b15c02ddee0e" />
+<img width="1891" height="901" alt="image" src="https://github.com/user-attachments/assets/4dfa6054-d87c-4c55-ac92-3c9f0de5000c" />
+
 
 ---
 
