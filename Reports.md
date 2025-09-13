@@ -53,11 +53,11 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** Last week I modified the requirements and backlog from deliverable 1. We are having some problems related to the correct way to make the diagrams. For this week, I am going to implement and test the assigned requirement as well as finish deliverable 2. 
 
 ### Weekly 8: 2025-09-08
-**-Camilo:**
+**-Camilo:** Last week I implemented the assigned requirements and finished the second deliverable. We were having some problems related to the way the continue without registering button was working. For this week, I will check the correct functionality of the assigned requirements.
 
-**-Samuel:**
+**-Samuel:** Last week I implemented the assigned requirements and finished the second deliverable. We were having some problems related to the language used in the buttons. This week, I am going to check if all the assigned requirements are working correctly and build the readme with my team's help.
 
-**-Matias:**
+**-Matias:** Last week I implemented the assigned requirements and finished the second deliverable. We were having some problems related to the way the log out button was working. For this week, I am going to check if all the assigned requirements are working correctly.
 
 ### Weekly 9: 2025-09-15
 **-Camilo:**
@@ -115,6 +115,7 @@ This week, we organized the requirements that we were going to start implementin
  We should continue meeting each week as we discuss what are we going to do as well as start developing the planned work. We should start reading in advance the topics for the class and asking what is the correct format for each topic (e.g. the requirements). We should stop editing the code all at the same time and let the others know when we are editing.
 
 ### Retrospective 2
+We should continue meeting each week, because in that meeting we assign what each one of us is going to do that week, so everything is organized. We should check other examples of each activity needed for each deliverable, so it brightens our minds in different ways. We should stop leaving the weekly meeting for later, as it is needed to know what are we doing that week.
 
 ### Retrospective 3
 
