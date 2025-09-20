@@ -60,11 +60,11 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** Last week I implemented the assigned requirements and finished the second deliverable. We were having some problems related to the way the log out button was working. For this week, I am going to check if all the assigned requirements are working correctly.
 
 ### Weekly 9: 2025-09-15
-**-Camilo:**
+**-Camilo:** Last week we presented the second sprint. We are not facing any issues at the moment. For this week, we are going to decide which requirements we will be developing in the third sprint.
 
-**-Samuel:**
+**-Samuel:** Last week we presented the second sprint. We are not facing any issues at the moment. For this week, we are going to decide which requirements we will be developing in the third sprint.
 
-**-Matias:**
+**-Matias:** Last week we presented the second sprint. We are not facing any issues at the moment. For this week, we are going to decide which requirements we will be developing in the third sprint.
 
 ### Weekly 10: 2025-09-22
 **-Camilo:**
