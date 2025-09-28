@@ -67,18 +67,18 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** Last week we presented the second sprint. We are not facing any issues at the moment. For this week, we are going to decide which requirements we will be developing in the third sprint.
 
 ### Weekly 10: 2025-09-22
-**-Camilo:**
+**-Camilo:** Last week we decided which requirements we will be developing in the third sprint. We are currently not facing any issues. For this week, I will analize how to implement the assigned requirements.
 
-**-Samuel:**
+**-Samuel:** Last week we decided which requirements we will be developing in the third sprint. We are currently not facing any issues. For this week, I will analize how to implement the assigned requirements.
 
-**-Matias:**
+**-Matias:** Last week we decided which requirements we will be developing in the third sprint. We are currently not facing any issues. For this week, I will analize how to implement the assigned requirements.
 
 ### Weekly 11: 2025-09-29
-**-Camilo:**
+**-Camilo:** Last week I analized and planned how to implement the assigned requirements. I am facing some issues regarding the purchase button. For this week, we will correct the font size and bond use in the fonts.
 
-**-Samuel:**
+**-Samuel:** Last week I analized and planned how to implement the assigned requirements. I am facing some issues regarding the favourite button. For this week, we will correct the font size and bond use in the fonts.
 
-**-Matias:**
+**-Matias:** Last week I analized and planned how to implement the assigned requirements. I am facing some issues regarding the embeddings. For this week, we will correct the font size and bond use in the fonts.
 
 ### Weekly 12: 2025-10-06
 **-Camilo:**
