@@ -80,28 +80,21 @@ This week, we organized the requirements that we were going to start implementin
 
 **-Matias:** Last week I analized and planned how to implement the assigned requirements. I am facing some issues regarding the embeddings. For this week, we will correct the font size and bond use in the fonts.
 
-### Weekly 12: 2025-10-06
+### Weekly 12: 2025-10-13
 **-Camilo:**
 
 **-Samuel:**
 
 **-Matias:**
 
-### Weekly 13: 2025-10-13
+### Weekly 13: 2025-10-20
 **-Camilo:**
 
 **-Samuel:**
 
 **-Matias:**
 
-### Weekly 14: 2025-10-20
-**-Camilo:**
-
-**-Samuel:**
-
-**-Matias:**
-
-### Weekly 15: 2025-10-27
+### Weekly 14: 2025-10-27
 **-Camilo:**
 
 **-Samuel:**
