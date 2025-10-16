@@ -196,3 +196,60 @@ Link: https://youtu.be/gb658mkOZIc
 
 ## 3. Video
 https://youtu.be/j-_7v7F9zxY
+
+
+---
+
+# Deliverable 3: MVP
+
+## 1. Architecture & Data
+
+### 1.1 Deployment Diagram
+
+Old Diagram
+
+<img width="1838" height="400" alt="image" src="https://github.com/user-attachments/assets/1ba7b910-72f9-4478-af6e-298bc60ebfde" />
+
+Improved Diagram
+
+<img width="1741" height="601" alt="Despliegue 2 drawio" src="https://github.com/user-attachments/assets/5337988f-eb05-4762-a6c9-169c14dcd70b" />
+
+
+---
+
+### 1.2 Component Diagram
+
+Old Diagram
+
+<img width="808" height="413" alt="image" src="https://github.com/user-attachments/assets/2f7c54b0-5741-450c-b327-90e3252cda58" />
+
+Improved Diagram
+
+<img width="611" height="395" alt="Componentes 2 drawio" src="https://github.com/user-attachments/assets/2516c011-ea94-4d7c-b7b5-9d13266e38d6" />
+
+
+---
+
+### 1.3 Data Model
+
+Old Diagram
+
+<img width="448" height="552" alt="image" src="https://github.com/user-attachments/assets/815d9a25-dfe8-4968-8368-1ebe65b77ea5" />
+
+Improved Diagram
+
+<img width="651" height="332" alt="Datos 2 drawio" src="https://github.com/user-attachments/assets/976fe3d1-e2ff-4e82-91d3-bd038b73fa65" />
+
+
+---
+
+## 2. Corporate Image
+<img width="1536" height="1024" alt="logo_souffle_bg_ff97d9_text_c93384" src="https://github.com/user-attachments/assets/3d54c79d-e8b6-4834-b5a1-53a05d2d384b" />
+
+![Imagen de WhatsApp 2025-10-15 a las 19 19 14_a01454d3](https://github.com/user-attachments/assets/52d9f888-d667-4c4d-8745-2a761e274c20)
+
+![Imagen de WhatsApp 2025-10-15 a las 19 19 48_eb12dfb1](https://github.com/user-attachments/assets/40dc004b-f91f-4ddc-99dc-7e3a17241d5e)
+
+---
+
+## 3. Video
