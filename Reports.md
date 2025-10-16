@@ -73,6 +73,10 @@ This week, we organized the requirements that we were going to start implementin
 
 **-Matias:** Last week we decided which requirements we will be developing in the third sprint. We are currently not facing any issues. For this week, I will analize how to implement the assigned requirements.
 
+![Imagen de WhatsApp 2025-09-11 a las 10 00 34_a00c007e](https://github.com/user-attachments/assets/c5e7980b-ea6a-42e1-8b78-3f4c571cb24c)
+![Imagen de WhatsApp 2025-09-11 a las 10 00 34_dd61b8ee](https://github.com/user-attachments/assets/9bf43db2-8011-44e1-ab56-a15938107370)
+
+
 ### Weekly 11: 2025-09-29
 **-Camilo:** Last week I analized and planned how to implement the assigned requirements. I am facing some issues regarding the purchase button. For this week, we will correct the font size and bond use in the fonts.
 
