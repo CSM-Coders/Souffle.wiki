@@ -253,3 +253,4 @@ Improved Diagram
 ---
 
 ## 3. Video
+https://youtu.be/EOixQm92XGE
