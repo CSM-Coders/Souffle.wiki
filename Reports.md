@@ -76,13 +76,14 @@ This week, we organized the requirements that we were going to start implementin
 ![Imagen de WhatsApp 2025-09-11 a las 10 00 34_a00c007e](https://github.com/user-attachments/assets/c5e7980b-ea6a-42e1-8b78-3f4c571cb24c)
 ![Imagen de WhatsApp 2025-09-11 a las 10 00 34_dd61b8ee](https://github.com/user-attachments/assets/9bf43db2-8011-44e1-ab56-a15938107370)
 
-
 ### Weekly 11: 2025-09-29
 **-Camilo:** Last week I analized and planned how to implement the assigned requirements. I am facing some issues regarding the purchase button. For this week, we will correct the font size and bond use in the fonts.
 
 **-Samuel:** Last week I analized and planned how to implement the assigned requirements. I am facing some issues regarding the favourite button. For this week, we will correct the font size and bond use in the fonts.
 
 **-Matias:** Last week I analized and planned how to implement the assigned requirements. I am facing some issues regarding the embeddings. For this week, we will correct the font size and bond use in the fonts.
+
+![Imagen de WhatsApp 2025-10-15 a las 21 16 06_f0bfe062](https://github.com/user-attachments/assets/689811ce-d9a6-483f-8938-6ddaeb6854a0)
 
 ### Weekly 12: 2025-10-13
 **-Camilo:** Last week I implemented some requirements. I faced some issues regarding the analitics page. For this week, I will finish the implementation of my requeriments.
