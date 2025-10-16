@@ -81,11 +81,11 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** Last week I analized and planned how to implement the assigned requirements. I am facing some issues regarding the embeddings. For this week, we will correct the font size and bond use in the fonts.
 
 ### Weekly 12: 2025-10-13
-**-Camilo:**
+**-Camilo:** Last week I implemented some requirements. I faced some issues regarding the analitics page. For this week, I will finish the implementation of my requeriments.
 
-**-Samuel:**
+**-Samuel:** Last week I worked on my requeriments. I faced some issues regarding the creation of the favorite button. For this week, I will finish the deliverable (deployment diagram)
 
-**-Matias:**
+**-Matias:** Last week I implemented the assigned requeriments. I am not facing any issues. For this week, I will finish the deliverable (the diagrams).
 
 ### Weekly 13: 2025-10-20
 **-Camilo:**
