@@ -116,5 +116,6 @@ This week, we organized the requirements that we were going to start implementin
 We should continue meeting each week, because in that meeting we assign what each one of us is going to do that week, so everything is organized. We should check other examples of each activity needed for each deliverable, so it brightens our minds in different ways. We should stop leaving the weekly meeting for later, as it is needed to know what are we doing that week.
 
 ### Retrospective 3
+We should continue meeting each week, because in that meeting we assign what each one of us is going to do that week, so everything is organized, making it easier for ourselves. We should start checking and implementing the next requirements. We should stop doing the weekly meeting on a random day, it should be on Sunday, so we have more time to develop what we planned.
 
 ### Retrospective 4
