@@ -93,11 +93,11 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** Last week I implemented the assigned requeriments. I am not facing any issues. For this week, I will finish the deliverable (the diagrams).
 
 ### Weekly 13: 2025-10-20
-**-Camilo:**
+**-Camilo:** Last week we presented the third sprint. We are not facing any issues at the moment. For this week, we are going to decide which requirements we will be developing in the fourth sprint.
 
-**-Samuel:**
+**-Samuel:** Last week we presented the third sprint. We are not facing any issues at the moment. For this week, we are going to decide which requirements we will be developing in the fourth sprint.
 
-**-Matias:**
+**-Matias:** Last week we presented the third sprint. We are not facing any issues at the moment. For this week, we are going to decide which requirements we will be developing in the fourth sprint.
 
 ### Weekly 14: 2025-10-27
 **-Camilo:**
