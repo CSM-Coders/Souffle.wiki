@@ -100,12 +100,18 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** Last week we presented the third sprint. We are not facing any issues at the moment. For this week, we are going to decide which requirements we will be developing in the fourth sprint.
 
 ### Weekly 14: 2025-10-27
-**-Camilo:**
+**-Camilo:** Last week we decided which requirements we will be developing in the fourth sprint. We are currently not facing any issues. For this week, I will analize how to implement the assigned requirements and start implementing them.
+
+**-Samuel:** Last week we decided which requirements we will be developing in the fourth sprint. We are currently not facing any issues. For this week, I will analize how to implement the assigned requirements and start implementing them.
+
+**-Matias:** Last week we decided which requirements we will be developing in the fourth sprint. We are currently not facing any issues. For this week, I will analize how to implement the assigned requirements and start implementing them.
+
+### Weekly 15: 2025-11-3
+**-Camilo:** 
 
 **-Samuel:**
 
 **-Matias:**
-
 
 ## 2. Retrospective
 
