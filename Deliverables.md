@@ -262,6 +262,27 @@ https://youtu.be/EOixQm92XGE
 
 ## 1. Project requirements
 
+| Requirement Identifier | Requirement Description | Developed (Yes/No) | Sprint |
+|------------------------|-------------------------|--------------------|--------|
+| FR01 | While the user is on the home page, the system should display a welcome message. | Yes | 1 |
+| FR02 | The system shall display the course catalog. | Yes | 1 |
+| FR03 | If the user selects a course in the catalog, the system shall display course details. | Yes | 1 |
+| FR04 | The system shall allow the user to purchase a course and record the transaction. | Yes | 3 |
+| FR05 | The system should allow the user to search courses by name. | Yes | 2 |
+| FR06 | The system should display an “about us” section with instructor info and contact options. | Yes | 1 |
+| FR07 | The system could allow the user to register using email and password. | Yes | 2 |
+| FR08 | The system could authenticate a user via login and start a session. | Yes | 2 |
+| FR09 | The system could end the session and return the user to the home page when logging out. | Yes | 2 |
+| FR10 | The system could allow the user to mark or unmark a course as favorite. | Yes | 3 |
+| FR11 | The system should allow the admin to update course data. | Yes | 4 |
+| FR12 | The system should allow the admin to delete a course. | Yes | 4 |
+| FR13 | The system could show charts summarizing enrollments or sales over time. | Yes | 3 |
+| FR14 | The system could retrieve relevant courses using AI-based natural language queries. | Yes | 3 |
+| FR15 | The system should allow the user to leave course reviews. | Yes | 4 |
+| FR16 | The system should display the list of reviews for the selected course. | Yes | 4 |
+| FR17 | The system should allow the admin or reviewer to delete a selected review. | Yes | 4 |
+| FR18 | The system should allow the user to contact the owner via WhatsApp. | Yes | 1 |
+
 
 ---
 
