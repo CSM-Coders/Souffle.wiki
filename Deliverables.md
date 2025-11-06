@@ -267,21 +267,21 @@ https://youtu.be/EOixQm92XGE
 | FR01 | While the user is on the home page, the system should display a welcome message. | Yes | 1 |
 | FR02 | The system shall display the course catalog. | Yes | 1 |
 | FR03 | If the user selects a course in the catalog, the system shall display course details. | Yes | 1 |
-| FR04 | The system shall allow the user to purchase a course and record the transaction. | Yes | 3 |
-| FR05 | The system should allow the user to search courses by name. | Yes | 2 |
-| FR06 | The system should display an “about us” section with instructor info and contact options. | Yes | 1 |
-| FR07 | The system could allow the user to register using email and password. | Yes | 2 |
-| FR08 | The system could authenticate a user via login and start a session. | Yes | 2 |
-| FR09 | The system could end the session and return the user to the home page when logging out. | Yes | 2 |
-| FR10 | The system could allow the user to mark or unmark a course as favorite. | Yes | 3 |
-| FR11 | The system should allow the admin to update course data. | Yes | 4 |
-| FR12 | The system should allow the admin to delete a course. | Yes | 4 |
-| FR13 | The system could show charts summarizing enrollments or sales over time. | Yes | 3 |
-| FR14 | The system could retrieve relevant courses using AI-based natural language queries. | Yes | 3 |
-| FR15 | The system should allow the user to leave course reviews. | Yes | 4 |
-| FR16 | The system should display the list of reviews for the selected course. | Yes | 4 |
-| FR17 | The system should allow the admin or reviewer to delete a selected review. | Yes | 4 |
-| FR18 | The system should allow the user to contact the owner via WhatsApp. | Yes | 1 |
+| FR04 | The system shall provide the user with the ability to purchase the course and record the transaction, decreasing the available quota. | Yes | 3 |
+| FR05 | The system should provide the user with the ability to search courses by name. | Yes | 2 |
+| FR06 | The system should display an “about us” section with instructor information and contact options. | Yes | 1 |
+| FR07 | If the user selects the sign-up option, then the system could provide the user with the ability to register using email and password. | Yes | 2 |
+| FR08 | If the user selects the login option, then the system could authenticate the user via email and password and start a session. | Yes | 2 |
+| FR09 | If an authenticated user requests to log out, then the system could end the session and return the user to the home page. | Yes | 2 |
+| FR10 | While on the home page, the system could provide the user with the ability to mark or unmark the course as favorite. | Yes | 3 |
+| FR11 | The system should provide the admin with the ability to update course data. | Yes | 4 |
+| FR12 | The system should provide the admin with the ability to delete the course. | Yes | 4 |
+| FR13 | The system could provide the admin with the ability to view charts summarizing course enrollments or sales over time. | Yes | 3 |
+| FR14 | The system could be able to retrieve relevant courses using AI-based search from a natural-language query entered by the user. | Yes | 3 |
+| FR15 | The system should provide the user with the ability to leave reviews associated with the course. | Yes | 4 |
+| FR16 | While on a course details page, the system should display the list of reviews for that course. | Yes | 4 |
+| FR17 | The system should provide the admin and the reviewer with the ability to delete the selected review. | Yes | 4 |
+| FR18 | The system should provide the user with the ability to contact the owner via WhatsApp. | Yes | 1 |
 
 
 ---
