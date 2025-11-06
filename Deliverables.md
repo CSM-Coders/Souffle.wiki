@@ -254,3 +254,35 @@ Improved Diagram
 
 ## 3. Video
 https://youtu.be/EOixQm92XGE
+
+
+---
+
+# Deliverable 4: MVP + Documentation
+
+## 1. Project requirements
+
+
+---
+
+## 2. System design
+
+### 2.1 Deployment View
+
+<img width="1851" height="601" alt="Despliegue 2 drawio" src="https://github.com/user-attachments/assets/beeb16c6-1153-40ca-b61c-c74d2ca2ab38" />
+
+---
+
+### 2.2 Implementation View 
+
+<img width="633" height="415" alt="Componentes 2 drawio" src="https://github.com/user-attachments/assets/bd489447-7e4f-4cc0-8a48-2839025b3b8b" />
+
+---
+
+### 2.3 Data Model
+
+<img width="721" height="391" alt="Datos 2 drawio" src="https://github.com/user-attachments/assets/d1aa8f5a-b418-471f-9c6e-6c26396bdd90" />
+
+---
+
+## 3. Video
