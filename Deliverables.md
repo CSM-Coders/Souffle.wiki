@@ -306,4 +306,12 @@ https://youtu.be/EOixQm92XGE
 
 ---
 
-## 3. Video
+## 3. Deployment
+
+<img width="1919" height="966" alt="image" src="https://github.com/user-attachments/assets/0161a355-f290-4afd-9813-2c0b6f39b297" />
+
+<img width="1893" height="953" alt="image" src="https://github.com/user-attachments/assets/596e701b-4169-4b8c-b7c2-2b709cd4ee60" />
+
+---
+
+## 4. Video
