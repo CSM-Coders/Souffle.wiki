@@ -74,10 +74,6 @@ The information was mainly obtained through meetings with Soufflé's owner. Duri
 
 - https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado%20en%20un%20producto%20%F0%9F%98%81
 
-3. Souffle's owner (Susana Gómez) phone number
-
-- +57 314 7607756
-
 4. Documentation 
 - ISO/IEC/IEEE 29148:2011 Standard  
 - Example projects: NAX, TalentSwap, FridgeToFeast  
