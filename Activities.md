@@ -29,10 +29,6 @@ https://www.instagram.com/susisouffle/
 
 https://api.whatsapp.com/send?phone=573054882667&text=Hola!%20Estoy%20interesado%20en%20un%20producto%20%F0%9F%98%81
 
-3. Soufflé owner's number (Susana Gómez)
-
-+57 314 7607756
-
 ### 5. Functional Requirements
 
 - **FR01**: While the user is on the home page, the system should display a welcome message. (S)
