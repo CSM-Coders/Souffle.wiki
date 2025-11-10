@@ -107,11 +107,18 @@ This week, we organized the requirements that we were going to start implementin
 **-Matias:** Last week we decided which requirements we will be developing in the fourth sprint. We are currently not facing any issues. For this week, I will analize how to implement the assigned requirements and start implementing them.
 
 ### Weekly 15: 2025-11-3
-**-Camilo:** 
+**-Camilo:** Last week I started implementing the assigned requirements. I had some issues regarding the delete course requirement. For this week, I will finish implementing the requirements.
 
-**-Samuel:**
+**-Samuel:** Last week I continued implementing the assigned requirements. I had no issues. For this week, I will continue with the assigned requiremrents.
 
-**-Matias:**
+**-Matias:** Last week I continued developing the assigned requirements. I had some issues regarding the delete review requirement. For this week, I will finish the implementation of the requirements and the deliverable.
+
+### Weekly 16: 2025-11-10
+**-Camilo:** Last week I finished the implementation of the assigned requirements and we finished the deliverable. We are currently not facing any issues. For this week, we will present the fourth sprint.
+
+**-Samuel:** Last week I finished the implementation of the assigned requirements and we finished the deliverable. We are currently not facing any issues. For this week, we will present the fourth sprint.
+
+**-Matias:** Last week I finished the implementation of the assigned requirements and we finished the deliverable. We are currently not facing any issues. For this week, we will present the fourth sprint.
 
 ## 2. Retrospective
 
