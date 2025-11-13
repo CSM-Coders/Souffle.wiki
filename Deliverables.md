@@ -286,7 +286,7 @@ https://youtu.be/EOixQm92XGE
 
 ### 2.1 Deployment View
 
-<img width="1851" height="601" alt="Despliegue 2 drawio" src="https://github.com/user-attachments/assets/beeb16c6-1153-40ca-b61c-c74d2ca2ab38" />
+<img width="1851" height="601" alt="Despliegue 2 drawio" src="https://github.com/user-attachments/assets/a3b5b613-a8e8-4fdc-9a59-b4318f997405" />
 
 ---
 
